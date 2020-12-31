@@ -1,4 +1,4 @@
 Numerical methods are a collection of algorithms to accomplish numerical based mathematics. 
 
-For example:
-$$f(x) = 3x + 5$$
+These methods may solve for:
+Roots, Linear Algebra Systems, Optimizations, Curve Fitting, Differentiation and Integration as well as Differential Equations.
